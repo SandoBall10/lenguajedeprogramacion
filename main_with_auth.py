@@ -146,6 +146,8 @@ def run_gui_with_auth():
         
         from gui.main_window_with_auth import MainWindowWithAuth
         
+import utils.transport
+import utils.session
         app = MainWindowWithAuth()
         app.run()
         
